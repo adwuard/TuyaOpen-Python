@@ -1,0 +1,40 @@
+# Python
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+__pycache__/
+.pytest_cache/
+*.egg-info
+
+# C extensions
+*.o
+*.a
+*.so
+*.dylib
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# TuyaOpen build artifacts
+TuyaOpen/build/
+TuyaOpen/cache/
+
+# Extension module
+tuya_python/_tuya_python.so
+tuya_python/_tuya_python.pyd
+
+# Runtime data
+tuyadb/
+
